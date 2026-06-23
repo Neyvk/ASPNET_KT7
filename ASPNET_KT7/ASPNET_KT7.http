@@ -1,0 +1,6 @@
+@ASPNET_KT7_HostAddress = http://localhost:5020
+
+GET {{ASPNET_KT7_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
