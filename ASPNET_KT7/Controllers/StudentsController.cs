@@ -7,16 +7,7 @@ namespace ASPNET_KT7.Controllers
     [Route("api/[controller]")]
     public class StudentsController : ControllerBase
     {
-        private static List<Student> students = new()
-        {
-            new Student
-            {
-                Id = 1,
-                FullName = "Иван Иванов",
-                Age = 20,
-                Group = "ИС-21"
-            }
-        };
+        private static List<Student> students = new();
 
         [HttpGet]
         public ActionResult<IEnumerable<Student>> GetAll()
